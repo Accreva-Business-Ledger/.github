@@ -1,6 +1,6 @@
 # Contributing
 
-Accreva accepts focused corrections and documentation improvements in its public repositories.
+ACCREVA accepts focused corrections and documentation improvements in its public repositories.
 
 ## Before opening a pull request
 

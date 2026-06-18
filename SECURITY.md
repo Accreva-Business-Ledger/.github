@@ -17,4 +17,4 @@ We will acknowledge a complete report within five business days. We will share s
 
 ## Scope
 
-This policy covers Accreva's public GitHub repositories and public website. Private product environments require written authorization before security testing.
+This policy covers ACCREVA's public GitHub repositories and public website. Private product environments require written authorization before security testing.
