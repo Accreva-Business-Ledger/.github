@@ -1,0 +1,27 @@
+name: Documentation change
+description: Request a correction or clarification in public documentation.
+title: "docs: "
+labels:
+  - documentation
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page or file
+      placeholder: Link or repository path
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Current problem
+      description: Quote the unclear or incorrect section and explain the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed change
+      description: Provide replacement text or the facts that the documentation should cover.
+    validations:
+      required: true
