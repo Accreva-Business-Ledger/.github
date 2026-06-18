@@ -1,0 +1,44 @@
+name: Bug report
+description: Report a reproducible problem in a public repository.
+title: "bug: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Do not include credentials, customer data, private URLs, or vulnerability details. Follow SECURITY.md for security reports.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      placeholder: Accreva-Business-Ledger/repository-name
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: State the observed behavior and the expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: List the smallest set of steps that reproduces the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the operating system, tool versions, and commit SHA when relevant.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Submission checks
+      options:
+        - label: I removed secrets and private data.
+          required: true
+        - label: This report does not describe a security vulnerability.
+          required: true

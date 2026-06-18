@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security report
+    url: mailto:hello@accreva.com?subject=%5BSecurity%5D%20Vulnerability%20report
+    about: Report suspected vulnerabilities without publishing details.
+  - name: Company contact
+    url: https://accreva.com
+    about: Contact Accreva about product and company matters.
