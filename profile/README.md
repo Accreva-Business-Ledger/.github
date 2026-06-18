@@ -1,8 +1,16 @@
-# Accreva
+# ACCREVA
 
-Accreva builds ERP and accounting automation software for growing businesses.
+## Intelligent Business Core
 
-Our product work lives in private repositories to protect customer systems, security controls, and company intellectual property. We publish selected engineering practices, architecture notes, and non-production examples when they can help partners and developers understand our approach.
+**Smarter decisions. Automated execution. Governed records.**
+
+ACCREVA helps companies make smarter decisions, automate business execution,
+and maintain governed, audit-ready records.
+
+Our product work lives in private repositories to protect customer systems,
+security controls, and company intellectual property. We publish selected
+engineering practices, architecture notes, and non-production examples that
+explain our approach without exposing product source code.
 
 ## Focus areas
 
