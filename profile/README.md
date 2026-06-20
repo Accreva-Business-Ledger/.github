@@ -15,6 +15,8 @@ Our product work lives in private repositories to protect customer systems, secu
 
 Our team tracks product work through issues, pull requests, automated checks, and code review. The application separates user interfaces, domain services, data access, and agent tooling. The API owns database writes. Financial mutations require tenant checks and audit records.
 
+This organization hosts selected public resources, technical references, and open project material. Core product repositories may remain private for security, product integrity, and customer trust reasons.
+
 ## Public repositories
 
 - [Engineering handbook](https://github.com/Accreva-Business-Ledger/engineering-handbook)
